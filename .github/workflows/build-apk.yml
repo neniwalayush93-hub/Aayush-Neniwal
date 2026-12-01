@@ -40,7 +40,7 @@ jobs:
   build-release-apk:
     name: Build Signed Release APK (Optional)
     runs-on: ubuntu-latest
-    if: ${{ secrets.KEYSTORE_BASE64 != '' && secrets.STORE_PASSWORD != '' && secrets.KEY_PASSWORD != '' }}
+               if: ${{ secrets.KEYSTORE_BASE64 != '' && secrets.STORE_PASSWORD != '' && secrets.KEY_PASSWORD != '' }} 
 
     steps:
       - name: Checkout repository
